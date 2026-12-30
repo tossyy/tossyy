@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toshiki Katsube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&family=Source+Code+Pro:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="wrapper">
+
+    <!-- About -->
+    <section class="about">
+      <h1>勝部 駿貴</h1>
+      <p>東京大学。モバイルアプリの個人開発と、Vision & Language の研究をしています。</p>
+    </section>
+
+    <hr>
+
+    <!-- Research -->
+    <section>
+      <h2>Research</h2>
+
+      <div class="research">
+        <h3>DEJIMA: A Large-Scale Japanese Vision & Language Dataset</h3>
+        <p class="venue">国際学会 LREC 2026 にて発表予定 — The University of Tokyo & RIKEN</p>
+        <p>
+          日本語のVision-and-Language研究向けに、388万件の画像テキストペアからなるデータセットを構築した。
+          Web収集→物体検出→LLMの3段階パイプラインで、既存の日本語データセットの24〜39倍の規模を実現。
+        </p>
+        <img src="assets/images/dejima-pipeline.svg" alt="DEJIMA pipeline" class="research-img">
+        <p class="tech">CLIP / RAM / Grounding DINO / LLM / LLaVA / Common Crawl</p>
+        <div class="research-links">
+          <a href="https://arxiv.org/abs/2512.00773" target="_blank" rel="noopener">Paper</a>
+          <a href="https://huggingface.co/datasets/MIL-UT/DEJIMA-dataset" target="_blank" rel="noopener">Dataset</a>
+          <a href="https://github.com/mil-tokyo/DEJIMA-construct" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Projects -->
+    <section>
+      <h2>修士1年</h2>
+
+      <div class="app">
+        <div class="app-visual">
+          <img src="assets/images/syntopic.1781ee81.svg" alt="SynTopic">
+        </div>
+        <div class="app-info">
+          <h3>SynTopic</h3>
+          <p>
+            業務の中で生まれる情報や暗黙知を構造化・活用するSaaS。
+            日々の会話やメモから情報同士の関係性を保ったまま構造化し再利用可能にすることで、
+            情報収集・蓄積にかかる時間を削減し、本来注力すべき意思決定に集中できる環境を実現する。
+            修士課程で SynTopic 株式会社の立ち上げに参画し、蓄積された情報を活用する AI Agent の開発を担当。
+            ユーザーの入力や行動履歴から文脈を理解し必要な情報を提示するロジックの設計・実装に加え、
+            情報を価値に変換するプロダクト体験の設計にも関与した。
+          </p>
+          <p class="tech">React (Remix) / TypeScript / NestJS / PostgreSQL / Temporal / Weaviate</p>
+          <a href="https://syntopic.io/ja/" target="_blank" rel="noopener">Website</a>
+        </div>
+      </div>
+
+      <div class="app">
+        <div class="app-visual">
+          <img src="assets/images/astalk-screenshot.png" alt="AsTalk">
+        </div>
+        <div class="app-info">
+          <h3>
+            <img src="assets/images/astalk-icon.png" alt="" class="app-icon">
+            AsTalk（アストーク）
+          </h3>
+          <p>
+            自分の言葉で日本語を録音すると、AIが英語に翻訳してスピーキング練習の教材を作ってくれるアプリ。
+            文ごとの発音フィードバックやフルスピーチ練習ができる。
+          </p>
+          <p class="tech">React Native / TypeScript / Expo / Cloud Functions / Firestore / Gemini API</p>
+          <a href="https://apps.apple.com/jp/app/%E3%82%A2%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF/id6756672054"
+            target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+
+      <div class="app">
+        <div class="app-visual">
+          <img src="assets/images/commandgolf-screenshot.png" alt="Command Golf">
+        </div>
+        <div class="app-info">
+          <h3>
+            <img src="assets/images/commandgolf-icon.png" alt="" class="app-icon">
+            Command Golf
+          </h3>
+          <p>
+            できるだけ少ないコマンドでキャラをゴールまで導くパズルゲーム。
+            ループや条件分岐を組み合わせて最短解を目指す。50以上のステージとランダム生成モードあり。
+          </p>
+          <p class="tech">React Native / TypeScript / Expo</p>
+          <a href="https://apps.apple.com/jp/app/command-golf/id6757800921" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+
+      <div class="app">
+        <div class="app-visual">
+          <img src="assets/images/bookkeeping-screenshot.png" alt="簿記3級">
+        </div>
+        <div class="app-info">
+          <h3>
+            <img src="assets/images/bookkeeping-icon.png" alt="" class="app-icon">
+            東大生が作った簿記3級
+          </h3>
+          <p>
+            日商簿記3級の合格を目指す学習アプリ。
+            5段階カリキュラムに沿って仕訳・勘定・決算を演習でき、SM-2による間隔反復と模擬試験モードを搭載。
+            累計476ダウンロード。
+          </p>
+          <p class="tech">React Native / TypeScript / Expo / Zustand</p>
+          <a href="https://apps.apple.com/jp/app/%E6%9D%B1%E5%A4%A7%E7%94%9F%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%9F%E7%B0%BF%E8%A8%983%E7%B4%9A/id6757947471"
+            target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>学部3年</h2>
+
+      <div class="app">
+        <div class="app-visual">
+          <video src="assets/videos/engine.mp4" autoplay muted loop playsinline></video>
+        </div>
+        <div class="app-info">
+          <h3>エンジン車製作</h3>
+          <p>
+            鉄の切り出しからエンジンを組み上げる授業で、5人チームで取り組んだ。
+            他の班がエンジン単体を作る中、自分たちは車を作ることに挑戦。
+            歯車を組み合わせてエンジンの回転速度に対し車輪の回転速度を落とすことでトルクを上げ、実際に走行できる車を完成させた。
+          </p>
+        </div>
+      </div>
+
+      <div class="app">
+        <div class="app-visual">
+          <video src="assets/videos/synccube.mp4" autoplay muted loop playsinline></video>
+        </div>
+        <div class="app-info">
+          <h3>SyncCube</h3>
+          <p>
+            K-POPのMVから顔認識でメンバーの個別カットを自動抽出し、3Dキューブの各面にマッピングして再生するシステム。
+            マイコンのIMUセンサーで視点をリアルタイムに操作できる。
+          </p>
+          <p class="tech">Python / OpenGL / InsightFace / OpenCV / PySerial</p>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>学部2年</h2>
+
+      <div class="app">
+        <div class="app-visual">
+          <video src="assets/videos/cansat.mp4" autoplay muted loop playsinline></video>
+        </div>
+        <div class="app-info">
+          <h3>CanSat ローバー制御</h3>
+          <p>
+            ドローンから投下後、自律的にゴールまで走行するローバーの制御プログラム。
+            気圧・光・加速度センサーによる冗長な落下判定、GPS＋カルマンフィルタによるナビゲーション、
+            PID制御、障害物回避、カメラによるゴール色検出と重心追従を実装。
+            第18回能代宇宙イベント「目的地点到達競技」全国2位。
+          </p>
+          <p class="tech">Raspberry Pi / Python / GPS / IMU / OpenCV / PID制御 / WebUI</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Toshiki Katsube</p>
+  </footer>
+
+</body>
+
+</html>

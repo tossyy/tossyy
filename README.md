@@ -4,7 +4,7 @@ Master's student at the University of Tokyo, working on vision-and-language rese
 
 東京大学の修士課程で Vision & Language を研究しています。SynTopic で AI Agent を開発し、個人でもモバイルアプリを作っています。
 
-[Portfolio](https://tossyy.github.io/my-profile/)
+[Portfolio](https://tossyy.github.io/tossyy/)
 
 ## Research
 
